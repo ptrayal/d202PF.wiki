@@ -1,0 +1,1 @@
+Ok, so all the modularization will be done in several files.  For example, deities are called by the DetermineCampaign() code in deities.c.
