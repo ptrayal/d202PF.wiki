@@ -1,1 +1,1 @@
-Ok, so all the modularization will be done in several files.  For example, deities are called by the DetermineCampaign() code in deities.c.
+So, after some work, I've begun to work on putting all the code for modules in the newly created modules.c/h files.  This will consolidate it into one place to make it easier to switch between code without it being difficult or too hard-coded.
